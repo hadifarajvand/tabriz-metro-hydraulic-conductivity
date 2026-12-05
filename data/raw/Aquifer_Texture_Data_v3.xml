@@ -1,0 +1,785 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata>
+  <idinfo>
+    <citation>
+      <citeinfo>
+        <origin>Jason S. Finkelstein</origin>
+        <origin>Donald A. Walter</origin>
+        <origin>Jack Monti, Jr.</origin>
+        <pubdate>20201001</pubdate>
+        <title>Aquifer texture data describing the Long Island aquifer system (ver. 3.0, December 2021)</title>
+        <geoform>Digital</geoform>
+        <pubinfo>
+          <pubplace>Troy, NY</pubplace>
+          <publish>U.S. Geological Survey</publish>
+        </pubinfo>
+        <onlink>https://doi.org/10.5066/P954DLLC</onlink>
+        <lworkcit>
+          <citeinfo>
+            <origin>Walter, Donald A.</origin>
+            <origin>Finkelstein, Jason S.</origin>
+            <pubdate>2020</pubdate>
+            <title>Distribution of selected hydrogeologic characteristics of the upper glacial and Magothy aquifers, Long Island, New York</title>
+            <geoform>SIR 2020-5023</geoform>
+            <pubinfo>
+              <pubplace>Reston, VA</pubplace>
+              <publish>U.S. Geological Survey</publish>
+            </pubinfo>
+            <onlink>https://doi.org/10.3133/sir20205023</onlink>
+          </citeinfo>
+        </lworkcit>
+      </citeinfo>
+    </citation>
+    <descript>
+      <abstract>The data contained in this data release support USGS Scientific Investigations Report 2020-5023, "Distribution of selected hydrogeologic characteristics of the upper glacial and Magothy aquifers, Long Island, New York" (Walter and Finkelstein, 2020).
+
+This data release contains estimates of aquifer texture describing the Long Island aquifer system. These estimates in total can be considered a model of aquifer texture describing unconsolidated sediments in the following principal units: 1) Upper glacial aquifer, 2) Jameco aquifer, 3) Monmouth Greensand confining unit, and 4) Magothy aquifer. The Lloyd aquifer, a major aquifer on Long Island, is not included in the model due to a lack of available data.  Aquifer texture characteristics estimated include: 1) horizontal hydraulic conductivity, 2) vertical hydraulic conductivity, and 3) the probabilities of occurrence of a) clay/silt, b) lignite, and c) pyrite. Probabilities of lignite and pyrite occurrence are limited to the Magothy aquifer and Monmouth Greensand. 
+
+The aquifer texture was estimated using lithologic descriptions obtained from 1,769 boreholes across Long Island using methods similar to Arihood (2008), Faunt and others (2010), and Walter and others (2018). In total, 36,364 unique lithologic descriptions from the boreholes were compiled and categorized into 45 separate USGS Ground-Water Site-Inventory (GWSI) System codes (USGS, 2004). The boreholes used to derive the texture model targeted the deepest hole within each 1-mi2 cell of a Long Island-wide grid. The 45 GWSI codes were further aggregated into 14 categories: 7 each for glacial and Cretaceous aquifer sediments. Each of the 14 categories were assigned estimated values of horizontal and vertical conductivity based on previous investigations and literature values for the Long Island aquifer system (Smolensky and others, 1989; Lindner and Reilly, 1983;  McClymonds and Franke, 1972; Franke and Getzen, 1976) and similar hydrogeologic environments on the coastal plain of Massachusetts (Barlow and Hess, 1993; Barlow, 1989; Masterson and Barlow, 1997; Masterson and others, 1998; Guswa and LeBlanc, 1985; Guswa and Londquist, 1976; LeBlanc and others, 1986; Walter and others, 1996).  
+
+Horizontal and vertical hydraulic conductivities were estimated for each of the 14 aggregated lithologic codes. Subsequent calculations were applied to these values to determine a thickness-weighted mean and geometric mean hydraulic conductivity for 10-foot intervals across Long Island. An ordinary kriging interpolation was performed on these points within each 10-foot interval to generate a set of grids, with a 500-foot resolution.
+
+The probability of occurrence of clay, lignite, and pyrite was determined from binary variables assigned using keywords in the lithologic descriptions. Descriptions containing the appropriate keywords were assigned a probability of 1, while a value of 0 was assigned to those without the keywords. The mean probability of the occurrence of clay, lignite, and pyrite (represented as binary variables) was computed for each 10-foot interval for each borehole. Ultimately, a database of X, Y, and Z coordinates, estimates of horizontal and vertical hydraulic conductivity and the probability of occurrence of clay, lignite, and pyrite was assembled.
+
+The results of this analysis are documented as two sets of comma-delimited text files that include the location and altitude of the center of each cell along with an estimated value of each textural characteristic. Spatial coordinates are in feet, relative to the NAD27 datum. The altitude is in feet, NAVD88 datum. Data describing the upper glacial aquifer is contained in the file named ‘Pleistocene_Sediments.txt’. Data for the Cretaceous sediments underlying the glacial aquifer, are broken into three separate text files (Cretaceous_Sediments_1, 2, and 3) due to their size.
+
+First posted October 01, 2020, ver. 1.0
+Revised December 2020, ver. 2.0
+Revised December 2021, ver. 3.0
+
+Version 3.0: This version of the dataset now corrects for a spatial X,Y offset of the data points presented in version 2.0. 
+
+Version 2.0: This version of the dataset now includes the data points that were omitted in version 1.0.
+
+Version 1.0: This version of the dataset had data points omitted that should have been included in the published Pleistocene and Cretaceous text files.</abstract>
+      <purpose>In 2016, the U.S Geological Survey’s National Water Quality Assessment (NAWQA) Program began an investigation into the distribution of groundwater age in the aquifer and how age relates to contaminant susceptibility, for Long Island, New York. Existing data were compiled and analyzed, and the results were used to develop a numerical model of the aquifer system. As part of this effort, lithologic descriptions, geophysical data and ancillary well construction data were compiled from deep boreholes across the island. These data were assembled into a GIS database and used to develop three-dimensional renderings of key aquifer characteristics, including horizontal and vertical hydraulic conductivity and the probability of occurrence of lignite and clay. These modeled distributions were used to inform development of groundwater-flow models and statistical models of water quality.</purpose>
+    </descript>
+    <timeperd>
+      <timeinfo>
+        <sngdate>
+          <caldate>2018</caldate>
+        </sngdate>
+      </timeinfo>
+      <current>publication date</current>
+    </timeperd>
+    <status>
+      <progress>Complete</progress>
+      <update>Unknown</update>
+    </status>
+    <spdom>
+      <bounding>
+        <westbc>-74.089050293609</westbc>
+        <eastbc>-71.825866699949</eastbc>
+        <northbc>41.29605209823</northbc>
+        <southbc>40.494671005331</southbc>
+      </bounding>
+    </spdom>
+    <keywords>
+      <theme>
+        <themekt>USGS Thesaurus</themekt>
+        <themekey>Texture model</themekey>
+        <themekey>Conductivity</themekey>
+        <themekey>Clay</themekey>
+        <themekey>Lignite</themekey>
+        <themekey>Pyrite</themekey>
+        <themekey>Hydraulic conductivity</themekey>
+        <themekey>Aquifer</themekey>
+      </theme>
+      <theme>
+        <themekt>USGS Metadata Identifier</themekt>
+        <themekey>USGS:605b9461d34e189488343b5f</themekey>
+      </theme>
+      <place>
+        <placekt>Geographic Names Information System (GNIS)</placekt>
+        <placekey>Long Island</placekey>
+        <placekey>New York</placekey>
+        <placekey>Kings County</placekey>
+        <placekey>Queens County</placekey>
+        <placekey>Nassau County</placekey>
+        <placekey>Suffolk County</placekey>
+      </place>
+    </keywords>
+    <accconst>none</accconst>
+    <useconst>none</useconst>
+    <ptcontac>
+      <cntinfo>
+        <cntperp>
+          <cntper>Jason Finkelstein</cntper>
+          <cntorg>U.S. Geological Survey, New York Water Science Center</cntorg>
+        </cntperp>
+        <cntpos>Hydrologist</cntpos>
+        <cntaddr>
+          <addrtype>mailing and physical</addrtype>
+          <address>425 Jordan Road</address>
+          <city>Troy</city>
+          <state>NY</state>
+          <postal>12180</postal>
+          <country>US</country>
+        </cntaddr>
+        <cntvoice>518-285-5606</cntvoice>
+        <cntemail>jfinkels@usgs.gov</cntemail>
+      </cntinfo>
+    </ptcontac>
+    <crossref>
+      <citeinfo>
+        <origin>Arihood, Leslie D.</origin>
+        <pubdate>2008</pubdate>
+        <title>Processing, analysis, and general evaluation of well-driller logs for estimating hydrogeologic parameters of the glacial sediments in a ground-water flow model of the Lake Michigan basin</title>
+        <pubinfo>
+          <pubplace>Reston, VA</pubplace>
+          <publish>U.S. Geologic Survey</publish>
+        </pubinfo>
+        <onlink>https://pubs.usgs.gov/sir/2008/5184/</onlink>
+      </citeinfo>
+    </crossref>
+    <crossref>
+      <citeinfo>
+        <origin>Barlow, Paul M.</origin>
+        <pubdate>1989</pubdate>
+        <title>Determination of aquifer properties from a thermal tracer experiment</title>
+        <pubinfo>
+          <pubplace>Washington, D.C.</pubplace>
+          <publish>EOS</publish>
+        </pubinfo>
+      </citeinfo>
+    </crossref>
+    <crossref>
+      <citeinfo>
+        <origin>Barlow, Paul M.</origin>
+        <origin>Hess, K.M.</origin>
+        <pubdate>1993</pubdate>
+        <title>Simulated hydrologic responses of the Quashnet River stream-aquifer system to proposed ground-water withdrawals</title>
+        <pubinfo>
+          <pubplace>Reston, VA</pubplace>
+          <publish>U.S. Geologic Survey</publish>
+        </pubinfo>
+        <onlink>https://pubs.er.usgs.gov/publication/wri934064</onlink>
+      </citeinfo>
+    </crossref>
+    <crossref>
+      <citeinfo>
+        <origin>Faunt, Claudia C.</origin>
+        <origin>Belitz, Kenneth</origin>
+        <origin>Hanson, Randall T.</origin>
+        <pubdate>2010</pubdate>
+        <title>Development of a three-dimensional model of sedimentary texture in valley-fill deposits of Central Valley, California</title>
+        <pubinfo>
+          <pubplace>N/A</pubplace>
+          <publish>Hydrogeology Journal</publish>
+        </pubinfo>
+      </citeinfo>
+    </crossref>
+    <crossref>
+      <citeinfo>
+        <origin>Franke, O.L.</origin>
+        <origin>Cohen, Philip</origin>
+        <pubdate>1972</pubdate>
+        <title>Regional rates of ground-water movement on Long Island, New York</title>
+        <pubinfo>
+          <pubplace>Reston, VA</pubplace>
+          <publish>U.S. Geologic Survey</publish>
+        </pubinfo>
+        <onlink>https://pubs.er.usgs.gov/publication/pp800C</onlink>
+      </citeinfo>
+    </crossref>
+    <crossref>
+      <citeinfo>
+        <origin>Franke, O.L.</origin>
+        <origin>Getaen, R.T.</origin>
+        <pubdate>1976</pubdate>
+        <title>Evaluation of hydrologic properties of the Long Island ground-water reservoir using cross-sectional analog models</title>
+        <pubinfo>
+          <pubplace>Reston, VA</pubplace>
+          <publish>U.S. Geologic Survey</publish>
+        </pubinfo>
+        <onlink>https://pubs.er.usgs.gov/publication/ofr75679</onlink>
+      </citeinfo>
+    </crossref>
+    <crossref>
+      <citeinfo>
+        <origin>Guswa, John H.</origin>
+        <origin>LeBlanc, Denis R.</origin>
+        <pubdate>1985</pubdate>
+        <title>Digital flow models of ground-water flow in the Cape Cod aquifer system, Massachusetts</title>
+        <pubinfo>
+          <pubplace>Reston, VA</pubplace>
+          <publish>U.S. Geologic Survey</publish>
+        </pubinfo>
+        <onlink>https://pubs.er.usgs.gov/publication/wsp2209</onlink>
+      </citeinfo>
+    </crossref>
+    <crossref>
+      <citeinfo>
+        <origin>Guswa, John H.</origin>
+        <origin>Londquist, Clark J.</origin>
+        <pubdate>1976</pubdate>
+        <title>Potential for development of ground water at a test site near Truro, Massachusetts</title>
+        <pubinfo>
+          <pubplace>Reston, VA</pubplace>
+          <publish>U.S. Geologic Survey</publish>
+        </pubinfo>
+        <onlink>https://pubs.er.usgs.gov/publication/ofr76614</onlink>
+      </citeinfo>
+    </crossref>
+    <crossref>
+      <citeinfo>
+        <origin>LeBlanc, Denis R.</origin>
+        <origin>Guswa, John H.</origin>
+        <origin>Frimpter, Michael H.</origin>
+        <origin>Londquist, Clark J.</origin>
+        <pubdate>1986</pubdate>
+        <title>Ground-water resources of Cape Cod, Massachusetts</title>
+        <pubinfo>
+          <pubplace>Reston, VA</pubplace>
+          <publish>U.S. Geologic Survey</publish>
+        </pubinfo>
+        <onlink>https://pubs.er.usgs.gov/publication/ha692</onlink>
+      </citeinfo>
+    </crossref>
+    <crossref>
+      <citeinfo>
+        <origin>Lindner, Juli B.</origin>
+        <origin>Reilly, Thomas E.</origin>
+        <pubdate>1983</pubdate>
+        <title>Analysis of three tests of the unconfined aquifer in southern Nassau County, Long Island, New York</title>
+        <pubinfo>
+          <pubplace>Reston, VA</pubplace>
+          <publish>U.S. Geologic Survey</publish>
+        </pubinfo>
+        <onlink>https://pubs.er.usgs.gov/publication/wri824021</onlink>
+      </citeinfo>
+    </crossref>
+    <crossref>
+      <citeinfo>
+        <origin>Masterson, John P.</origin>
+        <origin>Barlow, P.M.</origin>
+        <pubdate>1997</pubdate>
+        <title>Effects of simulated ground-water pumping and recharge on ground-water flow in Cape Cod, Martha’s Vineyard, and Nantucket Basins, Massachusetts</title>
+        <pubinfo>
+          <pubplace>Reston, VA</pubplace>
+          <publish>U.S. Geologic Survey</publish>
+        </pubinfo>
+        <onlink>https://pubs.er.usgs.gov/publication/wsp2447</onlink>
+      </citeinfo>
+    </crossref>
+    <crossref>
+      <citeinfo>
+        <origin>Masterson, John P.</origin>
+        <origin>Walter, Donald A.</origin>
+        <origin>Savoie, Jennifer</origin>
+        <pubdate>1998</pubdate>
+        <title>Use of particle-tracking to improve numerical model calibration and to analyze ground-water flow and contaminant migration, Massachusetts Military Reservation, western Cape Cod, Massachusetts</title>
+        <pubinfo>
+          <pubplace>Reston, VA</pubplace>
+          <publish>U.S. Geologic Survey</publish>
+        </pubinfo>
+        <onlink>https://pubs.er.usgs.gov/publication/ofr96214</onlink>
+      </citeinfo>
+    </crossref>
+    <crossref>
+      <citeinfo>
+        <origin>McClymonds, N.E.</origin>
+        <origin>Franke, O.L.</origin>
+        <pubdate>1972</pubdate>
+        <title>Water-transmitting properties of aquifers on Long Island, N.Y.</title>
+        <pubinfo>
+          <pubplace>Reston, VA</pubplace>
+          <publish>U.S. Geologic Survey</publish>
+        </pubinfo>
+        <onlink>https://pubs.er.usgs.gov/publication/pp627E</onlink>
+      </citeinfo>
+    </crossref>
+    <crossref>
+      <citeinfo>
+        <origin>Smolensky, Douglas A.</origin>
+        <origin>Buxton, Herbert T.</origin>
+        <origin>Shernoff, Peter K.</origin>
+        <pubdate>1989</pubdate>
+        <title>Hydrogeologic framework of Long Island, New York</title>
+        <pubinfo>
+          <pubplace>Reston, VA</pubplace>
+          <publish>U.S. Geologic Survey</publish>
+        </pubinfo>
+        <onlink>http://pubs.er.usgs.gov/publication/ha709</onlink>
+      </citeinfo>
+    </crossref>
+    <crossref>
+      <citeinfo>
+        <origin>Walter, Donald A.</origin>
+        <origin>Masterson, John P.</origin>
+        <origin>Barlow, Paul M.</origin>
+        <pubdate>1996</pubdate>
+        <title>Hydrogeology and analysis of ground-water-flow system, Sagamore marsh area, southeastern Massachusetts</title>
+        <pubinfo>
+          <pubplace>Reston, VA</pubplace>
+          <publish>U.S. Geologic Survey</publish>
+        </pubinfo>
+        <onlink>https://pubs.er.usgs.gov/publication/wri964200</onlink>
+      </citeinfo>
+    </crossref>
+    <crossref>
+      <citeinfo>
+        <origin>Walter, Donald A.</origin>
+        <origin>McCobb, Timothy D.</origin>
+        <origin>Fienen, Michael N.</origin>
+        <pubdate>2018</pubdate>
+        <title>Use of a numerical model to simulate the hydrologic system and transport of contaminants near Joint Base Cape Cpd, western Cape Cod, Massachusetts</title>
+        <pubinfo>
+          <pubplace>Reston, VA</pubplace>
+          <publish>U.S. Geologic Survey</publish>
+        </pubinfo>
+        <onlink>https://pubs.er.usgs.gov/publication/sir20185139</onlink>
+      </citeinfo>
+    </crossref>
+  </idinfo>
+  <dataqual>
+    <attracc>
+      <attraccr>No formal attribute accuracy tests were conducted</attraccr>
+    </attracc>
+    <logic>Consistency checks have been completed to ensure that data matches the details provided.</logic>
+    <complete>Data set is considered complete for the information presented, as described in the abstract. Users are advised to read the rest of the metadata record carefully for additional details.</complete>
+    <posacc>
+      <horizpa>
+        <horizpar>No formal positional accuracy tests were conducted</horizpar>
+      </horizpa>
+      <vertacc>
+        <vertaccr>No formal positional accuracy tests were conducted</vertaccr>
+      </vertacc>
+    </posacc>
+    <lineage>
+      <procstep>
+        <procdesc>A total of 36,364 lithologic descriptions from 1,769 boreholes were compiled and categorized into 45 separate USGS National Water Information System Groundwater Site Inventory (GWSI) codes. Each well represented the deepest borehole within each 1-mi2 cell of an island-wide grid. The 45 GWSI codes were further aggregated into 14 categories: 7 each for glacial and Cretaceous aquifer sediments. Each of the 14 categories were assigned estimated values of horizontal and vertical conductivity based on previous investigations and literature values for the Long Island aquifer system.</procdesc>
+        <procdate>2018</procdate>
+      </procstep>
+      <procstep>
+        <procdesc>Hydraulic conductivity were estimated for each of the 14 aggregated lithologic codes. Subsequent calculations were applied to these values to determine a thickness-weighted mean and geometric mean hydraulic conductivity for 10-foot intervals across Long Island. An ordinary kriging interpolation was performed on these points within each 10-foot interval to generate a set of grids, with a 500-foot resolution.</procdesc>
+        <procdate>2018</procdate>
+      </procstep>
+      <procstep>
+        <procdesc>Quasi-three-dimensional models were developed that consists of stacks of individual two-dimensional grids with a uniform thickness of 10 feet. Two sets of quasi-three-dimensional models were produced: 1) a set of grids each with a uniform altitude and 2) a set of grids whose altitudes vary as determined by the surface altitude of the top of the underlying Raritan Confining Unit, which is considered the bottom of the principal aquifer system of Long Island (Smolensky and others, 1989). The first set of grids, referred to as the “horizontal model”, is applied to the upper glacial aquifer and other Pleistocene sediments associated with Wisconsin glaciation. The top of the horizontal model is land surface, and the bottom of the model is the top of the Magothy aquifer. The second set of grids, referred to as the “sloping model”, is applied to the underlying Cretaceous and contiguous units, including the Magothy and Jameco aquifers and the Monmouth Greensand. The top of the sloping model is the top of the Magothy aquifer and extends to the top of the Raritan Confining Unit. The horizontal and sloping models, when combined, fully define the estimated aquifer characteristics for the principal aquifer system of Long Island.</procdesc>
+        <procdate>2019</procdate>
+      </procstep>
+      <procstep>
+        <procdesc>Additional python scripts mapped the probability of occurrence of clay, lignite, and pyrite to the three-dimensional models. These probabilities were determined from binary variables assigned (1 = yes, 0 = no) using keywords in the lithologic descriptions.</procdesc>
+        <procdate>2019</procdate>
+      </procstep>
+      <procstep>
+        <procdesc>The scripts were modified on 11/2020. The new text file outputs include all Pleistocene and Cretaceous data points that should have been a part of the original (version 1) data release.</procdesc>
+        <procdate>2020</procdate>
+      </procstep>
+      <procstep>
+        <procdesc>A spatial X,Y offset of the data was present in version 2.0 of the data release for both the Pleistocene and Cretaceous data points. The python scripts were modified on 11/3/2021 to correct the offset.</procdesc>
+        <procdate>2021</procdate>
+      </procstep>
+    </lineage>
+  </dataqual>
+  <spdoinfo>
+    <direct>Point</direct>
+  </spdoinfo>
+  <spref>
+    <horizsys>
+      <planar>
+        <mapproj>
+          <mapprojn>Lambert Conformal Conic</mapprojn>
+          <lambertc>
+            <stdparll>40.66666667</stdparll>
+            <stdparll>41.03333333</stdparll>
+            <longcm>41.03333333</longcm>
+            <latprjo>0.0</latprjo>
+            <feast>2000000.0</feast>
+            <fnorth>100000.0</fnorth>
+          </lambertc>
+        </mapproj>
+        <planci>
+          <plance>coordinate pair</plance>
+          <coordrep>
+            <absres>500.0</absres>
+            <ordres>500.0</ordres>
+          </coordrep>
+          <plandu>SURVEY_FEET</plandu>
+        </planci>
+      </planar>
+      <geodetic>
+        <horizdn>NAD_1927_StatePlane_New_York_Long_Island_FIPS_3104</horizdn>
+        <semiaxis>6378206.4</semiaxis>
+        <denflat>294.98</denflat>
+      </geodetic>
+    </horizsys>
+    <vertdef>
+      <altsys>
+        <altdatum>North American Vertical Datum of 1988</altdatum>
+        <altres>0.0</altres>
+        <altunits>Feet</altunits>
+        <altenc>Explicit elevation coordinate included with horizontal coordinates</altenc>
+      </altsys>
+    </vertdef>
+  </spref>
+  <eainfo>
+    <detailed>
+      <enttyp>
+        <enttypl>Attribute information for Pleistocene sediments text file</enttypl>
+        <enttypd>The attribute table includes details about the attributes located in the Pleistocene sediments text file.  The Pleistocene sediments text file is "Pleistocene_Sediments.txt."</enttypd>
+        <enttypds>User defined</enttypds>
+      </enttyp>
+      <attr>
+        <attrlabl>Id</attrlabl>
+        <attrdef>The entry number for each record in the tables. The Pleistocene sediments table has 4,326,471 records.</attrdef>
+        <attrdefs>User defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>0</rdommin>
+            <rdommax>4,326,470</rdommax>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>X</attrlabl>
+        <attrdef>The X coordinate, in feet, relative to the North American Datum of 1927 State Plane Long Island datum.</attrdef>
+        <attrdefs>User defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>1985878.737</rdommin>
+            <rdommax>2593233.292</rdommax>
+            <attrunit>Feet</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Y</attrlabl>
+        <attrdef>The Y coordinate, in feet, relative to the North American Datum of 1927 State Plane Long Island datum.</attrdef>
+        <attrdefs>User defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>113263.641</rdommin>
+            <rdommax>359225.018</rdommax>
+            <attrunit>Feet</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Z</attrlabl>
+        <attrdef>The Z coordinate is the elevation field, in feet, referenced to North American Vertical Datum of 1988.</attrdef>
+        <attrdefs>User defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>-675</rdommin>
+            <rdommax>295</rdommax>
+            <attrunit>Feet</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Kh</attrlabl>
+        <attrdef>Estimated values of horizontal hydraulic conductivity, in feet/day</attrdef>
+        <attrdefs>User defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>10</rdommin>
+            <rdommax>193.82</rdommax>
+            <attrunit>feet/day</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Kv</attrlabl>
+        <attrdef>Estimated values of vertical hydraulic conductivity, in feet/day</attrdef>
+        <attrdefs>User defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>1</rdommin>
+            <rdommax>9.45</rdommax>
+            <attrunit>feet/day</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>SiltClay</attrlabl>
+        <attrdef>The probability of occurrence of clay being present in the grid cell.</attrdef>
+        <attrdefs>User defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>0</rdommin>
+            <rdommax>0.998</rdommax>
+            <attrunit>Probability, from 0 to 1.</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Lignite</attrlabl>
+        <attrdef>The probability of occurrence of lignite being present in the grid cell.</attrdef>
+        <attrdefs>User defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>0</rdommin>
+            <rdommax>.983</rdommax>
+            <attrunit>Probability, from 0 to 1.</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Pyrite</attrlabl>
+        <attrdef>The probability of occurrence of pyrite being present in the grid cell.</attrdef>
+        <attrdefs>User defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>0</rdommin>
+            <rdommax>.991</rdommax>
+            <attrunit>Probability, from 0 to 1.</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Unit</attrlabl>
+        <attrdef>The model grid unit, that represents what sediment is present.</attrdef>
+        <attrdefs>User defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>Glacial sediments</edomvd>
+            <edomvds>User defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Row</attrlabl>
+        <attrdef>Model grid row number</attrdef>
+        <attrdefs>User defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>29</rdommin>
+            <rdommax>305</rdommax>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Col</attrlabl>
+        <attrdef>Model grid column number</attrdef>
+        <attrdefs>User defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>13</rdommin>
+            <rdommax>1247</rdommax>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Layer</attrlabl>
+        <attrdef>Model grid layer number</attrdef>
+        <attrdefs>User defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>1</rdommin>
+            <rdommax>98</rdommax>
+          </rdom>
+        </attrdomv>
+      </attr>
+    </detailed>
+    <detailed>
+      <enttyp>
+        <enttypl>Attribute information for Cretaceous sediments text files</enttypl>
+        <enttypd>The attribute table includes details about the attributes located in the Cretaceous sediments text files. The Cretaceous sediments text files are "Cretaceous_Sediments_1.txt," "Cretaceous_Sediments_2.txt," and "Cretaceous_Sediments_3.txt."</enttypd>
+        <enttypds>User defined</enttypds>
+      </enttyp>
+      <attr>
+        <attrlabl>Id</attrlabl>
+        <attrdef>The entry number for each record in the tables. The cretaceous sediments table has 11,057,376 records that are distributed among three tables due to size constraints.</attrdef>
+        <attrdefs>User defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>0</rdommin>
+            <rdommax>11,057,375</rdommax>
+            <attrunit>User defined</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>X</attrlabl>
+        <attrdef>The X coordinate, in feet, relative to the North American Datum of 1927 State Plane Long Island datum.</attrdef>
+        <attrdefs>User defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>1993973.192</rdommin>
+            <rdommax>2593233.292</rdommax>
+            <attrunit>Feet</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Y</attrlabl>
+        <attrdef>The Y coordinate, in feet, relative to the North American Datum of 1927 State Plane Long Island datum.</attrdef>
+        <attrdefs>User defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>113263.641</rdommin>
+            <rdommax>335270.091</rdommax>
+            <attrunit>Feet</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Z</attrlabl>
+        <attrdef>The Z coordinate is the elevation field, in feet, referenced to North American Vertical Datum of 1988.</attrdef>
+        <attrdefs>User defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>-1,314</rdommin>
+            <rdommax>243.751</rdommax>
+            <attrunit>Feet</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Kh</attrlabl>
+        <attrdef>Estimated values of horizontal hydraulic conductivity, in feet/day.</attrdef>
+        <attrdefs>User defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>1</rdommin>
+            <rdommax>207.214</rdommax>
+            <attrunit>Feet/day</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Kv</attrlabl>
+        <attrdef>Estimated values of vertical hydraulic conductivity, in feet/day</attrdef>
+        <attrdefs>User defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.001</rdommin>
+            <rdommax>10.145</rdommax>
+            <attrunit>Feet/day</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>SiltClay</attrlabl>
+        <attrdef>The probability of occurrence of clay being present in the grid cell.</attrdef>
+        <attrdefs>User defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>0</rdommin>
+            <rdommax>0.959</rdommax>
+            <attrunit>Probability, from 0 to 1.</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Lignite</attrlabl>
+        <attrdef>The probability of occurrence of lignite being present in the grid cell.</attrdef>
+        <attrdefs>User defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>0</rdommin>
+            <rdommax>0.838</rdommax>
+            <attrunit>Probability, from 0 to 1.</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Pyrite</attrlabl>
+        <attrdef>The probability of occurrence of pyrite being present in the grid cell.</attrdef>
+        <attrdefs>User defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>0</rdommin>
+            <rdommax>0.95</rdommax>
+            <attrunit>Probability, from 0 to 1.</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Unit</attrlabl>
+        <attrdef>The model grid unit, that represents what sediment is present.</attrdef>
+        <attrdefs>User defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>Cretaceous sediments</edomvd>
+            <edomvds>User defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Row</attrlabl>
+        <attrdef>Model grid row number</attrdef>
+        <attrdefs>User defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>48</rdommin>
+            <rdommax>305</rdommax>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Col</attrlabl>
+        <attrdef>Model grid column number</attrdef>
+        <attrdefs>User defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>18</rdommin>
+            <rdommax>1274</rdommax>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Layer</attrlabl>
+        <attrdef>Model grid layer number</attrdef>
+        <attrdefs>User defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>33</rdommin>
+            <rdommax>152</rdommax>
+          </rdom>
+        </attrdomv>
+      </attr>
+    </detailed>
+  </eainfo>
+  <distinfo>
+    <distrib>
+      <cntinfo>
+        <cntperp>
+          <cntper>Jason Finkelstein</cntper>
+          <cntorg>U.S. Geological Survey, New York Water Science Center</cntorg>
+        </cntperp>
+        <cntpos>Hydrologst</cntpos>
+        <cntaddr>
+          <addrtype>mailing and physical</addrtype>
+          <address>425 Jordan Road</address>
+          <city>Troy</city>
+          <state>NY</state>
+          <postal>12180</postal>
+          <country>US</country>
+        </cntaddr>
+        <cntvoice>518-285-5606</cntvoice>
+        <cntemail>jfinkels@usgs.gov</cntemail>
+      </cntinfo>
+    </distrib>
+    <distliab>The data have been approved for release by the U.S. Geological Survey (USGS). Although the data have been subjected to rigorous review and are substantially complete, the USGS reserves the right to revise the data pursuant to further analysis and review. Furthermore, the data are released on the condition that neither the USGS nor the U.S. Government shall be held liable for any damages resulting from authorized or unauthorized use. Although the data, software, and related material have been processed successfully on a computer system at the USGS, no warranty expressed or implied is made regarding the display or utility of the data for other purposes, nor on all computer systems, nor shall the act of distribution constitute any such warranty. The USGS or the U.S. Government shall not be held liable for improper or incorrect use of the data described and/or contained herein. Any use of trade, product, or firm names is for descriptive purposes only and does not imply endorsement by the U.S. Government.</distliab>
+    <techpreq>All files associated to this data release are available as text files.</techpreq>
+  </distinfo>
+  <metainfo>
+    <metd>20211215</metd>
+    <metc>
+      <cntinfo>
+        <cntperp>
+          <cntper>Jason Finkelstein</cntper>
+          <cntorg>U.S. Geological Survey, New York Water Science Center</cntorg>
+        </cntperp>
+        <cntpos>Hydrologist</cntpos>
+        <cntaddr>
+          <addrtype>mailing and physical</addrtype>
+          <address>425 Jordan Road</address>
+          <city>Troy</city>
+          <state>NY</state>
+          <postal>12180</postal>
+          <country>US</country>
+        </cntaddr>
+        <cntvoice>518-285-5606</cntvoice>
+        <cntemail>jfinkels@usgs.gov</cntemail>
+      </cntinfo>
+    </metc>
+    <metstdn>Content Standard for Digital Geospatial Metadata</metstdn>
+    <metstdv>FGDC-STD-001-1998</metstdv>
+  </metainfo>
+</metadata>

@@ -1,0 +1,65 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.coverage
+.tox/
+
+# Generated outputs (regenerate with the pipeline scripts)
+outputs/
+
+# Local tooling / assistant configuration (not project documentation)
+.claude/
+.claude-flow/
+.swarm/
+.ruv-swarm/
+.agents/
+.mcp.json
+CLAUDE.md
+*.rvf
+*.rvf.lock
+*.db
+
+# Source material that must not be redistributed
+data/raw/Unknown.pdf
+data/raw/Pleistocene_Sediments_1.txt
+base_article.txt
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
+
+# Large / binary data (keep the verified CSVs tracked)
+*.parquet
+*.h5
+*.feather
+
+# R
+.RData
+.Rhistory
+.Rproj.user/
+
+# Logs
+*.log
